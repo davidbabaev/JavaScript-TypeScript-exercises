@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-card">
+        <h1>Weather App</h1>
+        
+        <div class="search-bar">
+            <input type="text" placeholder="london" id="cityInput">
+            <button class="search-btn">Get Weather</button>
+            <p id="alert"></p>
+        </div>
+        <div id="weather-params">
+            <div class="divIcon">
+                <img class="weather-icon" src="" alt="">
+                <!-- <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2">
+                    <path d="M20 16.58A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25"></path>
+                    <line x1="8" y1="19" x2="8" y2="21"></line>
+                    <line x1="8" y1="13" x2="8" y2="15"></line>
+                    <line x1="16" y1="19" x2="16" y2="21"></line>
+                    <line x1="16" y1="13" x2="16" y2="15"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="12" y1="15" x2="12" y2="17"></line>
+                </svg> -->
+            </div>
+
+            <div class="temperature">12°C</div>
+            <div class="description">light rain</div>
+
+            <div class="weather-details">
+                <div class="detail">
+                    <div class="label">Feels like 12</div>
+                </div>
+                <div class="detail">
+                    <div class="label">Humidity 92%</div>
+                </div>
+                <div class="detail">
+                    <div class="label">Wind speed 8.72 m/s</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.ts" type="module"></script>
+</body>
+</html>

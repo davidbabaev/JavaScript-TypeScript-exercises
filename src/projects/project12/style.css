@@ -1,0 +1,123 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background: linear-gradient(135deg, #a8e063 0%, #56ab2f 50%, #00d2ff 100%);
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #1a237e;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #1a237e;
+    margin-bottom: 50px;
+}
+
+.notes-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.note {
+    width: 300px;
+    height: 200px;
+    background: rgba(200, 255, 200, 0.4);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.note:hover {
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+.add-note:hover {
+    transform: translateY(-5px);
+}
+
+textarea {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-family: 'Courier New', monospace;
+    font-size: 1rem;
+    color: #1a237e;
+    resize: none;
+}
+
+textarea::placeholder {
+    color: rgba(26, 35, 126, 0.5);
+}
+
+.add-note {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    background: rgba(200, 230, 255, 0.4);
+}
+
+.plus-icon {
+    font-size: 4rem;
+    color: rgba(26, 35, 126, 0.6);
+    font-weight: 300;
+    user-select: none;
+}
+
+.add-note:hover .plus-icon {
+    color: rgba(26, 35, 126, 0.9);
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+
+    .note {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .note {
+        height: 180px;
+    }
+
+    .plus-icon {
+        font-size: 3rem;
+    }
+} */

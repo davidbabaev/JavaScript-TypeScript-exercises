@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', monospace;
+    background: linear-gradient(135deg, #ff9a8b 0%, #ff7a6b 50%, #ff6b7a 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.dictionary-card {
+    background: rgba(255, 182, 193, 0.6);
+    backdrop-filter: blur(10px);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2rem;
+    color: #000;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 18px 20px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.8);
+    color: #333;
+    outline: none;
+    margin-bottom: 30px;
+    font-family: Arial, sans-serif;
+    transition: background 0.3s;
+}
+
+input:focus {
+    background: rgba(255, 255, 255, 1);
+}
+
+input::placeholder {
+    color: #999;
+}
+
+.word-info {
+    text-align: left;
+    margin-bottom: 30px;
+}
+
+.word-info p {
+    font-size: 1rem;
+    color: #000;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.word-title {
+    font-weight: 600;
+}
+
+.meaning {
+    font-weight: 400;
+}
+
+#wordTitle,
+#meaning {
+    font-weight: 400;
+}
+
+.audio-player {
+    display: flex;
+    justify-content: center;
+}
+
+audio {
+    width: 100%;
+    height: 50px;
+    border-radius: 25px;
+    outline: none;
+}
+
+audio::-webkit-media-controls-panel {
+    background: white;
+    border-radius: 25px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .dictionary-card {
+        padding: 30px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    input {
+        font-size: 1rem;
+        padding: 15px;
+    }
+
+    .word-info p {
+        font-size: 0.9rem;
+    }
+}
